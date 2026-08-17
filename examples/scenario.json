@@ -1,0 +1,8 @@
+{
+  "penetration_growth_rate": 0.15,
+  "employment_per_vehicle": 0.8,
+  "investment_elasticity": 0.000008,
+  "start_year": 2025,
+  "years_to_simulate": 5,
+  "max_penetration": 0.95
+}
