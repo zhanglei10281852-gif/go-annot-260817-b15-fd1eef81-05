@@ -296,5 +296,6 @@ func atomicWriteFile(path, content string) error {
 	if err := os.WriteFile(tmp, []byte(content), 0o644); err != nil {
 		return err
 	}
+	defer os.Remove(tmp)
 	return os.Rename(tmp, path)
 }
